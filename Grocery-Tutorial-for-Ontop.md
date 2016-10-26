@@ -69,8 +69,8 @@ Select **OK** to close the Preferences dialog.
 
 ## STEP 3 - Establish the Database Connection
 
-Return to the "Ontop Mappings" tab and make sure the sub-tab "Datasource manager" is selected. Fill out the parameters as below:
-- Connection URL: (Copy-and-paste the value from "JDBC URL" mentioned previously). For example in our case is `jdbc:h2:tcp://localhost/./data/posc-groceries`
+Return to the "Ontop Mappings" tab and make sure the sub-tab "Datasource manager" is selected. Fill out the parameters which is similar to our previous H2 database setup.
+- Connection URL: `jdbc:h2:tcp://localhost/./data/posc-groceries`
 - Database Username: `sa`
 - Database Password: (leave blank)
 - Driver class: `org.h2.Driver`
