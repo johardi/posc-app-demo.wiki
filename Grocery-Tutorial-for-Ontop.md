@@ -25,22 +25,28 @@ We recommend you to download and use the first two files (the non-optional ones)
 
 Unzip the posc-grocery-h2.zip and navigate to its root directory using your favorite terminal application.
 
-In Linux or UNIX system:
+In Linux or UNIX systems:
 ```
-$ unzip posc-grocery-h2.zip
 $ cd h2
 $ ./h2.sh
 ```
 
-In Windows
+In Windows:
 ```
-C:/>
-C:/>
+> cd h2
+> h2.bat
 ```
 
-A browser window will appear with a welcoming page to our H2 grocery database. Look for "JDBC URL" and save the value for later use. In our case, the value to save is `jdbc:h2:tcp://localhost/./data/posc-groceries`
+A browser window will appear with a welcoming page to H2 database. Fill out the connection parameters as below and select **Connect**.
+- Saved Settings: `Generic H2 (Server)`
+- Driver Class: `org.h2.Driver`
+- JDBC URL: `jdbc:h2:tcp://localhost/./data/posc-groceries`
+- User Name: `sa`
+- Password: (leave blank)
 
 <img src="https://github.com/johardi/posc-app-demo/raw/master/Ontop/posc-grocery-h2.png" width="700"/>
+
+Our simple database has 2 tables: "CATALOG" and "STORE". Feel free to browse the table data.
 
 ## STEP 1 - Starting Ontop
 
